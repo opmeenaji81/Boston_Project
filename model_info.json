@@ -1,0 +1,73 @@
+{
+  "model_name": "Gradient Boosting (tuned)",
+  "features": [
+    "indus",
+    "chas",
+    "nox",
+    "rm",
+    "age",
+    "dis",
+    "rad",
+    "tax",
+    "ptratio",
+    "lstat"
+  ],
+  "sklearn_version": "1.9.1",
+  "cv_rmse": 3.0894490495744016,
+  "cv_r2": 0.8800651566012494,
+  "test_rmse": 2.635706716181346,
+  "test_r2": 0.9228102807596686,
+  "test_mae": 1.9545594855599204,
+  "feature_stats": {
+    "indus": {
+      "min": 0.74,
+      "max": 27.74,
+      "median": 9.9
+    },
+    "chas": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "nox": {
+      "min": 0.385,
+      "max": 0.871,
+      "median": 0.538
+    },
+    "rm": {
+      "min": 3.561,
+      "max": 8.725,
+      "median": 6.202
+    },
+    "age": {
+      "min": 6.0,
+      "max": 100.0,
+      "median": 76.7
+    },
+    "dis": {
+      "min": 1.1296,
+      "max": 10.7103,
+      "median": 3.0923
+    },
+    "rad": {
+      "min": 1.0,
+      "max": 24.0,
+      "median": 5.0
+    },
+    "tax": {
+      "min": 188.0,
+      "max": 711.0,
+      "median": 330.0
+    },
+    "ptratio": {
+      "min": 12.6,
+      "max": 21.2,
+      "median": 19.0
+    },
+    "lstat": {
+      "min": 1.73,
+      "max": 37.97,
+      "median": 10.97
+    }
+  }
+}
