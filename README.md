@@ -6,7 +6,7 @@ An end-to-end machine learning project that predicts the **median value of owner
 
 ## 🚀 Live Demo
 
-> 🔗 **Live App:** `PASTE_YOUR_LIVE_LINK_HERE`
+> 🔗 **Live App:** `(https://bostonhousedata.streamlit.app/)`
 >
 > Example: `https://your-app-name.streamlit.app`
 
